@@ -17,6 +17,16 @@ The original whitepaper remains available below, unchanged, as the v1 record.
 token has no defined role in the protocol at this time. If one is introduced,
 it will be documented before it is implemented.
 
+**Treasury transparency:** the project treasury holds 3,539,500,000 OCHAIN
+(~12.3% of supply) at
+`kaspa:qq7x32kafrku3jrmy6sqwn7lzmtvr0zhng9cl2hflj7kmdzuxef8vwzslz7gw`.
+These funds were migrated in 2026 from the original deploy wallet
+(`kaspa:qz94p8dqfmspcx3s8f3rr0dwwze9gpalt5jj8jcarlukuf86s3lcqz76ax086`, now
+retired with a dust balance) after a key-security review. Both addresses and
+the full migration are verifiable on-chain. Third-party trackers that watch the
+original deploy wallet will show "dev holds 0%" — the accurate figure is the
+treasury holding above.
+
 ---
 
 This repository contains the official white paper for the **OCHAIN meme token**, part of the Olive Chain project. OCHAIN is built on the **Kaspa BlockDAG** technology, focusing on supply chain transparency for the agricultural sector.
