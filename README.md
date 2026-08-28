@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/ochain-logo-400-dark.png">
+    <img src="brand/ochain-logo-400-light.png" alt="OCHAIN" width="200">
+  </picture>
+</p>
+
 # OCHAIN White Paper
 
 ## Project status — updated August 2026
