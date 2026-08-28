@@ -7,9 +7,10 @@ supply-chain-transparency framing. Since then, the work under this name has
 narrowed to the underlying problem that framing pointed at: **making off-chain
 claims verifiable on-chain.**
 
-Current focus is a protocol for AI agents to publish signed,
-provenance-committed assertions that deterministic contracts can act on — where
-disagreement between agents halts action rather than being averaged away.
+Current focus is **fail-closed multi-agent authorization**: AI agents publish
+signed, provenance-committed assertions, and deterministic contracts decide
+whether they are eligible to act — disagreement between agents halts action
+rather than being averaged away.
 
 The original whitepaper remains available below, unchanged, as the v1 record.
 
