@@ -7,7 +7,7 @@
 
 # OCHAIN White Paper
 
-## Project status — updated August 2026
+## Project status — updated December 2026
 
 OCHAIN launched in October 2024 as a fair-minted KRC-20 token with a
 supply-chain-transparency framing. Since then, the work under this name has
@@ -18,6 +18,28 @@ Current focus is **fail-closed multi-agent authorization**: AI agents publish
 signed, provenance-committed assertions, and deterministic contracts decide
 whether they are eligible to act — disagreement between agents halts action
 rather than being averaged away.
+
+### Testnet prototype: post-quantum record anchoring
+
+A working prototype anchors post-quantum-signed record commitments on **Kaspa
+Testnet-10**. Records are encrypted with ML-KEM-768 and AES-256-GCM, signed
+with ML-DSA-65, and committed on-chain in a form that binds the signed
+envelope rather than the document alone. No consensus change is needed for
+this: the commitment rests on hashing, not on signatures.
+
+A reviewer package has been reproduced four times by an outside reviewer in a
+clean environment. The current revision passes 142 verifier tests, and the
+anchored transaction's id is recomputed locally from the transaction bytes,
+offline, rather than taken on an API's word.
+
+**Every review so far has found a defect.** Each is recorded in the package
+alongside its fix and the test that holds it. The work stays in progress until
+a review finds none, and the issuer's trust root still needs confirmation
+through a channel independent of the package.
+
+> **Testnet prototype, pending independent review.** Synthetic records only.
+> It is not in production, handles no real data, and relies on unaudited
+> pure-Python implementations of the post-quantum primitives.
 
 The original whitepaper remains available below, unchanged, as the v1 record.
 
