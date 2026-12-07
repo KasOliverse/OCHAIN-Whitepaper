@@ -41,6 +41,40 @@ through a channel independent of the package.
 > It is not in production, handles no real data, and relies on unaudited
 > pure-Python implementations of the post-quantum primitives.
 
+### Verifying a record: the issuer trust root
+
+Verifying an OCHAIN record needs one value that cannot come from the package
+being verified. The key registry is hash-linked and its first event is signed
+by the key it registers, so the chain is internally consistent **whoever built
+it** - a registry built from a substituted root would verify perfectly from
+that root. Comparing the root against a value obtained elsewhere is what ties
+a registry to this project.
+
+Registry root fingerprint, `sha256(bootstrap ML-DSA-65 public key)`:
+
+```
+4acbba02 cbcf571a 31381111 c286270c 492c1e2c 4d073f8f f15053bb 11c27d35
+```
+
+As a single value:
+
+```
+4acbba02cbcf571a31381111c286270c492c1e2c4d073f8ff15053bb11c27d35
+```
+
+The verifier recomputes this from the evidence rather than reading it from a
+field, and will not treat a valid signature as proof of identity unless it
+matches what you supply:
+
+```
+python verify/verify_record.py --evidence evidence/fixture-02 --expect-root <value above>
+```
+
+**This page exists so that value can reach you without going through whoever
+sent you the package.** If the fingerprint and the package arrive together,
+nothing has been verified. The root is currently asserted by self-signature
+and by this page; it is not yet anchored on-chain.
+
 The original whitepaper remains available below, unchanged, as the v1 record.
 
 **Token status:** supply, mint mechanics, and distribution are unchanged. The
