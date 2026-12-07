@@ -27,15 +27,17 @@ with ML-DSA-65, and committed on-chain in a form that binds the signed
 envelope rather than the document alone. No consensus change is needed for
 this: the commitment rests on hashing, not on signatures.
 
-A reviewer package has been reproduced four times by an outside reviewer in a
-clean environment. The current revision passes 142 verifier tests, and the
+A reviewer package has been reproduced six times by an outside reviewer in a
+clean environment. The current revision passes 159 verifier tests, and the
 anchored transaction's id is recomputed locally from the transaction bytes,
 offline, rather than taken on an API's word.
 
-**Every review so far has found a defect.** Each is recorded in the package
-alongside its fix and the test that holds it. The work stays in progress until
-a review finds none, and the issuer's trust root still needs confirmation
-through a channel independent of the package.
+**The first five reruns each found a defect; the sixth found none.** Every one
+is recorded in the package alongside its fix and the test that holds it. One
+clean pass is not the end of it: the work stays in progress until a reviewer
+can also reproduce live acceptance from two independent sources, and the
+issuer's trust root still needs confirmation through a channel independent of
+the package.
 
 > **Testnet prototype, pending independent review.** Synthetic records only.
 > It is not in production, handles no real data, and relies on unaudited
